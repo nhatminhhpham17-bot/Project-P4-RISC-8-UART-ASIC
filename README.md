@@ -29,4 +29,28 @@
 ├── sim/           # Simulation artifacts (gate-level netlist & waveform)
 ├── slide_images/  # Block schematics and layout renders
 └── README.md
-Verification & Physical Signoff Summary (tt Corners)Signoff MetricResultTargetStatusSetup Worst Slack (WNS)+0.852 ns>= 0 nsPASSSetup TNS0.000 ns= 0 nsPASSHold Worst Slack (WNS)+0.308 ns>= 0 nsPASSHold TNS0.000 ns= 0 nsPASSReal Clock Skew0.032 ns<= 0.100 nsPASSRouting / Magic / KLayout DRC0 / 0 / 00PASSLVS Errors00PASSAntenna Violating Nets00PASSNote (ss corner reference): Setup WNS = -2.758 ns, Hold WNS = +0.345 ns.Physical Implementation MetricsStandard Cell Instances: 3,520Core Area: 27,705.3 µm²Core Utilization: 86.41% (0.864065)Die Dimensions: 178.46 µm × 189.18 µmFinal GDSII: results/risc8_uart_top.gds (copied from runs/RUN_2026-11-19_12-52-59/final/gds/risc8_uart_top.gds)Pre-Layout Reports (reports/): Yosys synthesis (synth_stat.txt, synth_check.txt), OpenSTA (sta_presynth.rpt, sta_jitter.rpt), and formal equivalence (lec_status.txt).
+```
+
+## Verification & Physical Signoff Summary (`tt` Corners)
+
+| Signoff Metric | Result | Target | Status |
+| :--- | :--- | :--- | :--- |
+| Setup Worst Slack (WNS) | `+0.852 ns` | `>= 0 ns` | PASS |
+| Setup TNS | `0.000 ns` | `= 0 ns` | PASS |
+| Hold Worst Slack (WNS) | `+0.308 ns` | `>= 0 ns` | PASS |
+| Hold TNS | `0.000 ns` | `= 0 ns` | PASS |
+| Real Clock Skew | `0.032 ns` | `<= 0.100 ns` | PASS |
+| Routing / Magic / KLayout DRC | `0 / 0 / 0` | `0` | PASS |
+| LVS Errors | `0` | `0` | PASS |
+| Antenna Violating Nets | `0` | `0` | PASS |
+
+*Note (`ss` corner reference): Setup WNS = `-2.758 ns`, Hold WNS = `+0.345 ns`.*
+
+## Physical Implementation Metrics
+
+- **Standard Cell Instances:** `3,520`
+- **Core Area:** `27,705.3 µm²`
+- **Core Utilization:** `86.41%` (`0.864065`)
+- **Die Dimensions:** `178.46 µm × 189.18 µm`
+- **Final GDSII:** `results/risc8_uart_top.gds` (copied from `runs/RUN_2026-11-19_12-52-59/final/gds/risc8_uart_top.gds`)
+- **Pre-Layout Reports (`reports/`):** Yosys synthesis (`synth_stat.txt`, `synth_check.txt`), OpenSTA (`sta_presynth.rpt`, `sta_jitter.rpt`), and formal equivalence (`lec_status.txt`).
